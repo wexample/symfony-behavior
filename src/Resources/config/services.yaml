@@ -1,0 +1,12 @@
+services:
+    _defaults:
+        autowire: true
+        autoconfigure: true
+        public: false
+
+    Wexample\SymfonyBehavior\:
+        resource: '../../{Service,Form}'
+
+    Wexample\SymfonyBehavior\Controller\:
+        resource: '../../Controller/*'
+        tags: ['controller.service_arguments']
