@@ -1,5 +1,7 @@
 # symfony-behavior
 
-Version: 1.0.1
+Version: 2.0.0
+
+Trees of decision in a Symfony application: the catalogs they are made of, described to their editor, and a form's field holding one, checked when sent
 
 ## Table of Contents
