@@ -1,7 +1,7 @@
 {
   "name": "wexample/symfony-behavior",
   "description": "Trees of decision in a Symfony application: the catalogs they are made of, described to their editor, and a form's field holding one, checked when sent",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "type": "library",
   "license": "MIT",
   "autoload": {
